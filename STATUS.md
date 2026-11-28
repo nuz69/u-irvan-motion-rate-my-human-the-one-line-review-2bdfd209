@@ -34,8 +34,9 @@ Rating-site flavour (2 stars, Verified Purchase) + one concrete human habit (47 
 - **14 pass / 0 failed / 5 skip / 5 at submission** (after resume fix; first check was 12 pass / 2 fail: thinking_turns 3<5, thinking_revised 1 write — fixed by resuming the same Gemini session for a verification + improvement edit).
 - Bundle: transcripts.tar.gz 25,976 B, sha256 `21406612606f07b90f0a969039736370e6b42c8365cefc0728ba7d1fb8477e8d`, 1 gemini-cli session, system prompt uploaded, MCP none.
 
-## Submit — PENDING (fill in after submit)
-- Submission id:
-- Claim code:
-- Commit submitted:
-- Server status:
+## ✅ SUBMITTED 28 Nov ~16:42 WIB (HTTP 202)
+- Submission `01a22188-76b7-76f9-b6a2-bd26d1b3beb7`, title "Two stars: would not compile again", signed by payout wallet 6WWpdAgWKUaDaodaGeUv8xeh2oD1AofW6X2jG8zi2KKb.
+- **Claim code: `AF-7KPP0-3BY32-APDFB-J2KBC`**
+- Commit submitted: e9898faa5ea57aefc743f13e00c8596edb5c33e7.
+- Server status verified: "checked, entry passed its checks (stage checked)" — outcome not decided yet; final at deadline 2026-11-29T19:00:00Z (30 Nov 02:00 WIB). Escrow Ft2KGNaZnpRahB79fW4eRKY1go5Zwss6DEHMC1DbXdAr (mainnet, open).
+- Note: GitHub About (homepage + topics makefun, ai-agents, bounties, growth) was set preemptively via `gh repo edit` after the sibling entry's first submit was refused for repo_about — this entry submitted clean on the first attempt.
