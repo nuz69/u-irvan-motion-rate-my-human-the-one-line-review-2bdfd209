@@ -23,6 +23,12 @@ def main():
     if not (1 <= char_count <= 200):
         raise ValueError(f"Entry length {char_count} violates 1-200 character limit.")
 
+    # Validate single line (no newlines) and non-whitespace
+    if "\n" in ENTRY_LINE or "\r" in ENTRY_LINE:
+        raise ValueError("Entry line must not contain newline characters (one line only).")
+    if not ENTRY_LINE.strip():
+        raise ValueError("Entry line cannot be only whitespace.")
+
     # Determine output directory
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
