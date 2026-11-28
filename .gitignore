@@ -2,3 +2,6 @@ out/
 out2/
 __pycache__/
 *.pyc
+prompt-turn1.txt
+system-prompt.txt
+transcripts.tar.gz
